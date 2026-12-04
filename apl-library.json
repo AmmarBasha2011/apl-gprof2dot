@@ -1,0 +1,20 @@
+{
+  "name": "gprof2dot",
+  "package": "gprof2dot",
+  "version": "1.0.0",
+  "title": "مكتبة gprof2dot — مكتبة gprof2dot للغة APL للغة APL",
+  "description": "مكتبة gprof2dot للغة APL. كلمات عربية للغة APL تلف حزمة gprof2dot.",
+  "entry": "gprof2dot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gprof2dot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gprof2dot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gprof2dot"
+}
